@@ -1,4 +1,4 @@
-# Oracle Cloud + React (Empleados) — Full Stack (Opción A: Node.js)
+# Oracle Cloud + React (Empleados) — Full Stack
 
 Este proyecto incluye:
 - **Backend**: Node.js + Express + `oracledb` (con soporte para **Oracle Cloud Wallet**)
@@ -25,7 +25,7 @@ npm run dev
 
 Luego abre la URL que te da Vite (normalmente http://localhost:5173).
 
-## Dónde cambiar la data (tu tabla real)
+## Dónde cambiar la data
 - Cambia la consulta SQL en: `backend/server.js` dentro del endpoint `/api/employees`.
 - Si tu tabla no se llama `EMPLOYEES`, sustituye:
   - nombre de tabla
